@@ -23,4 +23,7 @@
 
     <!-- Bottom margin size when fingerprint in display is active -->
     <dimen name="keyguard_indication_margin_bottom">400px</dimen>
+
+    <!-- Udfps fingerprint animation -->
+    <dimen name="udfps_animation_offset">-12dp</dimen>
 </resources>
